@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>OYA Ibiza</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #fdfcfb;
+  color: #1c1c1c;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: rgba(255,255,255,0.92);
+  padding: 18px 10px;
+  text-align: center;
+  z-index: 1000;
+  border-bottom: 1px solid #eee;
+}
+
+nav a {
+  margin: 0 14px;
+  text-decoration: none;
+  color: #1c1c1c;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+}
+
+/* HERO */
+header {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-box {
+  background: rgba(255,255,255,0.88);
+  padding: 60px 40px;
+  max-width: 700px;
+}
+
+.hero-box img {
+  width: 140px;
+  margin-bottom: 30px;
+}
+
+.hero-box h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 52px;
+  letter-spacing: 4px;
+  margin: 0;
+}
+
+.hero-box p {
+  font-size: 18px;
+  color: #7a6a55;
+}
+
+/* SECTIONS */
+section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 110px 25px;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.dual {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.image {
+  height: 420px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+}
+
+/* FORM */
+input, textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  margin-bottom: 15px;
+  font-family: inherit;
+}
+
+button {
+  background: #000;
+  color: #d6b47c;
+  border: none;
+  padding: 14px 35px;
+  cursor: pointer;
+  letter-spacing: 2px;
+}
+
+/* FOOTER */
+footer {
+  background: #000;
+  color: #d6b47c;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25D366;
+  color: white;
+  text-decoration: none;
+  padding: 14px 20px;
+  border-radius: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#villas">Villas</a>
+<a href="#yachts">Yachts</a>
+<a href="#experiences">Experiences</a>
+<a href="#booking">Booking</a>
+</nav>
+
+<header id="home">
+  <div class="hero-box">
+    <img src="https://i.imgur.com/eKxJp9z.png" alt="OYA Ibiza Logo">
+    <h1>OYA IBIZA</h1>
+    <p>Curated luxury concierge & soulful island experiences</p>
+  </div>
+</header>
+
+<section id="about">
+<h2>About OYA</h2>
+<div class="dual">
+<div>
+<p><strong>English</strong><br>
+OYA Ibiza is a private concierge offering carefully curated villas, yachts, and bespoke island experiences for those who value beauty, discretion, and effortless luxury. We design moments, not itineraries.</p>
+
+<p><strong>Español</strong><br>
+OYA Ibiza es un servicio de concierge privado que ofrece villas exclusivas, yates privados y experiencias personalizadas para quienes valoran la belleza, la discreción y el lujo sin esfuerzo. Creamos momentos, no itinerarios.</p>
+</div>
+<div class="image" style="background-image:url('https://images.unsplash.com/photo-1566073771259-6a8506099945');"></div>
+</div>
+</section>
+
+<section id="villas">
+<h2>Villas</h2>
+<p>Hand-selected private residences — architecture, privacy, soul, and exceptional locations.</p>
+<p>Residencias privadas cuidadosamente seleccionadas — arquitectura, privacidad, alma y ubicaciones excepcionales.</p>
+<div class="image" style="background-image:url('https://images.unsplash.com/photo-1505691938895-1758d7feb511');"></div>
+</section>
+
+<section id="yachts">
+<h2>Yachts</h2>
+<p>Private charters, sunset cruises, Formentera escapes and tailored journeys on the sea.</p>
+<p>Alquiler privado, cruceros al atardecer, escapadas a Formentera y experiencias personalizadas en el mar.</p>
+<div class="image" style="background-image:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21');"></div>
+</section>
+
+<section id="experiences">
+<h2>Experiences</h2>
+<p>Private chefs, wellness rituals, ceremonies, photographers, retreats, celebrations.</p>
+<p>Chefs privados, rituales de bienestar, ceremonias, fotógrafos, retiros y celebraciones.</p>
+<div class="image" style="background-image:url('https://images.unsplash.com/photo-1523413651479-597eb2da0ad6');"></div>
+</section>
+
+<section id="booking">
+<h2>Booking Request</h2>
+<form action="mailto:hello@oyaibiza.com" method="post">
+<input placeholder="Name / Nombre" required>
+<input placeholder="Email" required>
+<textarea rows="5" placeholder="Dates, number of guests, wishes / Fechas, número de personas, deseos"></textarea>
+<button>SEND REQUEST</button>
+</form>
+</section>
+
+<footer>
+<p>© OYA Ibiza</p>
+<p>Private Concierge · Luxury Experiences</p>
+<p>WhatsApp: +52 5579831118</p>
+</footer>
+
+<a href="https://wa.me/525579831118" class="whatsapp">WhatsApp</a>
+
+</body>
+</html>
